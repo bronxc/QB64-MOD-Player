@@ -11,7 +11,6 @@ $INCLUDEONCE
 '$INCLUDE:'StringFile.bi'
 '$INCLUDE:'File.bi'
 '$INCLUDE:'AudioConv.bi'
-'$INCLUDE:'MODPlayerShared.bm'
 
 CONST __C669LOADER_MAGIC_STD = "if"
 CONST __C669LOADER_MAGIC_EXT = "JN"

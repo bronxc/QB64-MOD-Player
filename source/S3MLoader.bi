@@ -11,7 +11,6 @@ $INCLUDEONCE
 '$INCLUDE:'AudioConv.bi'
 '$INCLUDE:'StringFile.bi'
 '$INCLUDE:'File.bi'
-'$INCLUDE:'MODPlayerShared.bm'
 '$INCLUDE:'Opal.bm'
 
 ''' @brief Parses and loads a Scream Tracker 3 (S3M) module from a memory buffer.

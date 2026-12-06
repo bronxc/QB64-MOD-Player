@@ -11,7 +11,6 @@ $INCLUDEONCE
 '$INCLUDE:'StringFile.bi'
 '$INCLUDE:'File.bi'
 '$INCLUDE:'AudioConv.bi'
-'$INCLUDE:'MODPlayerShared.bm'
 
 CONST __RADLOADER_MAGIC = "RAD by REALiTY!!"
 CONST __RADLOADER_VERSION_10 = &H10

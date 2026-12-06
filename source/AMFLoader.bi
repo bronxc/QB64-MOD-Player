@@ -11,7 +11,6 @@ $INCLUDEONCE
 '$INCLUDE:'AudioConv.bi'
 '$INCLUDE:'StringFile.bi'
 '$INCLUDE:'File.bi'
-'$INCLUDE:'MODPlayerShared.bm'
 
 CONST __AMFLOADER_MAGIC = "AMF"
 CONST __AMFLOADER_ASYLUM_MAGIC = "ASYLUM Music Format V1.0"

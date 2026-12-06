@@ -10,7 +10,6 @@ $INCLUDEONCE
 '$INCLUDE:'String.bi'
 '$INCLUDE:'StringFile.bi'
 '$INCLUDE:'File.bi'
-'$INCLUDE:'MODPlayerShared.bm'
 
 CONST __FARLOADER_MAGIC = "FAR" + CHR$(254)
 CONST __FARLOADER_EOF = _STR_CRLF + _CHR_SUB
